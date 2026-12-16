@@ -89,9 +89,9 @@ Para conocer detalladamente el funcionamiento de la aplicación, consulta el sig
 
 ## Integrantes
 
-- [Nombre del integrante 1](https://github.com/2337531e-byte)
-- [Nombre del integrante 2](https://github.com/chrisidfc)
-- [Nombre del integrante 3](https://github.com/yh9dwygzzd-oss)
+- [Julio Andres Rivera Molinero](https://github.com/2337531e-byte)
+- [Christopher Adrian Villaseñor Espino](https://github.com/chrisidfc)
+- [Emiliano Valdes Aguirre](https://github.com/yh9dwygzzd-oss)
 
 ## Objetivo académico
 
