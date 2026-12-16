@@ -81,11 +81,6 @@ La aplicación utiliza archivos JSON para guardar y recuperar configuraciones.
 
 Esto permite conservar los modelos y continuar trabajando con ellos posteriormente.
 
-## Documentación
-
-Para conocer detalladamente el funcionamiento de la aplicación, consulta el siguiente documento:
-
-- [Manual de Usuario](MANUAL_DE_USUARIO.md)
 
 ## Integrantes
 
